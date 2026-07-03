@@ -1,3 +1,4 @@
+#if UNITY_IOS
 using System;
 using System.Linq;
 using System.Runtime.InteropServices;
@@ -454,4 +455,5 @@ namespace Apple.GameKit.Leaderboards
         }
     }
 }
+#endif
 

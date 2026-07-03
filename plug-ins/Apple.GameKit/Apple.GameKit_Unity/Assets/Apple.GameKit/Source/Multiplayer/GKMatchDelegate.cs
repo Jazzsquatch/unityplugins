@@ -1,3 +1,5 @@
+#define GK_SOKETS
+#if UNITY_IOS
 using System;
 using System.Collections.Generic;
 using System.Runtime.InteropServices;
@@ -98,7 +100,7 @@ namespace Apple.GameKit.Multiplayer
         
         #region Callback Handlers
 
-        [MonoPInvokeCallback(typeof(InteropDataReceivedForPlayerHandler))]
+        [MonoPInvokeCallback(typeof(InteropDataReceivedForPlayerHandler))
         private static void OnDataReceivedForPlayer(IntPtr pointer, IntPtr nsDataPtr, IntPtr forRecipientPtr, IntPtr fromPlayerPtr)
         {
             InteropPInvokeExceptionHandler.CatchAndLog(() =>
@@ -201,3 +203,4 @@ namespace Apple.GameKit.Multiplayer
         }
     }
 }
+#endif

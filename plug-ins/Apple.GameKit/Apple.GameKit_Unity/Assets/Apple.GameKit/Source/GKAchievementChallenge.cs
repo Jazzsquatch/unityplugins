@@ -1,3 +1,4 @@
+#if UNITY_IOS
 using System;
 using System.Runtime.InteropServices;
 using Apple.Core;
@@ -29,3 +30,4 @@ namespace Apple.GameKit
         }
     }
 }
+#endif

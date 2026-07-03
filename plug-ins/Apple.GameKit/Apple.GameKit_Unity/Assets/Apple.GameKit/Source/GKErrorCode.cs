@@ -1,4 +1,5 @@
-﻿using System;
+﻿#if UNITY_IOS
+using System;
 using Apple.Core;
 
 namespace Apple.GameKit
@@ -105,3 +106,4 @@ namespace Apple.GameKit
         FriendRequestNotAvailable = 103,
     }
 }
+#endif

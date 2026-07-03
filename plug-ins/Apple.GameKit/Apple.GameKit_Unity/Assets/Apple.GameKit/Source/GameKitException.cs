@@ -1,4 +1,6 @@
-﻿using System;
+﻿
+#if UNITY_IOS
+using System;
 using Apple.Core.Runtime;
 
 namespace Apple.GameKit
@@ -43,3 +45,4 @@ namespace Apple.GameKit
         public NSDictionary<NSString, NSObject> UserInfo => NSError?.UserInfo ?? default;
     }
 }
+#endif

@@ -1,3 +1,4 @@
+#if UNITY_IOS
 using System;
 using System.Threading.Tasks;
 using UnityEngine;
@@ -73,3 +74,4 @@ namespace Apple.Core.Runtime
         }
     }
 }
+#endif

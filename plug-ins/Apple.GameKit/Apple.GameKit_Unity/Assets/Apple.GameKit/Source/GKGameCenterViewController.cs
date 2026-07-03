@@ -1,3 +1,4 @@
+#if UNITY_IOS
 using System;
 using System.Runtime.InteropServices;
 using System.Threading.Tasks;
@@ -176,3 +177,4 @@ namespace Apple.GameKit
         }
     }
 }
+#endif

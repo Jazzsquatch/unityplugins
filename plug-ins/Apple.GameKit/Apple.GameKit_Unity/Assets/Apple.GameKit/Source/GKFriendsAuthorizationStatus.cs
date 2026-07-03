@@ -1,3 +1,4 @@
+#if UNITY_IOS
 using System;
 
 namespace Apple.GameKit
@@ -26,3 +27,4 @@ namespace Apple.GameKit
         Authorized = 3
     }
 }
+#endif

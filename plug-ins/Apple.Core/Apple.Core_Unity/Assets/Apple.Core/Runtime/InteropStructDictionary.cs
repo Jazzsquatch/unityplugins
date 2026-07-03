@@ -1,3 +1,4 @@
+#if UNITY_IOS
 using System.Collections.Generic;
 using System.Linq;
 using System.Runtime.InteropServices;
@@ -42,3 +43,4 @@ namespace Apple.Core.Runtime
         }
     }
 }
+#endif

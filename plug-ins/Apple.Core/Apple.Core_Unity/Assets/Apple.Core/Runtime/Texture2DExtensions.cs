@@ -1,3 +1,4 @@
+#if UNITY_IOS
 using System;
 using UnityEngine;
 
@@ -34,3 +35,4 @@ namespace Apple.Core.Runtime
         }
     }
 }
+#endif

@@ -13,3 +13,5 @@ namespace Apple.GameKit
 #endif
     }
 }
+#if UNITY_IOS
+#endif

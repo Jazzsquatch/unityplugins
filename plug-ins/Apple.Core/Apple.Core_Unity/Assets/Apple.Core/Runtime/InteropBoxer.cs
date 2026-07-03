@@ -1,4 +1,5 @@
-﻿using System;
+﻿#if UNITY_IOS
+using System;
 using System.Collections.Concurrent;
 using System.Collections.Generic;
 
@@ -417,3 +418,4 @@ namespace Apple.Core.Runtime
         }
     }
 }
+#endif

@@ -1,3 +1,4 @@
+#if UNITY_IOS
 namespace Apple.Core.Runtime
 {
     public enum CFCalendarUnit : ulong
@@ -44,3 +45,4 @@ namespace Apple.Core.Runtime
         TimeZone           = (1 << 21),
     }
 }
+#endif

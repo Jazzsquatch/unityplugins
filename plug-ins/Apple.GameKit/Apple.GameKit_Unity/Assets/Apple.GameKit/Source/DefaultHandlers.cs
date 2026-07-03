@@ -1,3 +1,4 @@
+#if UNITY_IOS
 using System;
 using System.Runtime.InteropServices;
 using AOT;
@@ -11,7 +12,14 @@ namespace Apple.GameKit
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         public static void Init()
         {
-            Interop.DefaultNSExceptionHandler_Set(ThrowNSException);
+            try
+            {
+                Interop.DefaultNSExceptionHandler_Set(ThrowNSException);
+            }
+            catch (DllNotFoundException)
+            {
+                Debug.Log("[Apple.GameKit] Native GameKit wrapper not available on this platform. Skipping NSException handler registration.");
+            }
         }
 
         [MonoPInvokeCallback(typeof(NSExceptionCallback))]
@@ -32,7 +40,14 @@ namespace Apple.GameKit
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         public static void Init()
         {
-            Interop.DefaultNSErrorHandler_Set(ThrowNSError);
+            try
+            {
+                Interop.DefaultNSErrorHandler_Set(ThrowNSError);
+            }
+            catch (DllNotFoundException)
+            {
+                Debug.Log("[Apple.GameKit] Native GameKit wrapper not available on this platform. Skipping NSError handler registration.");
+            }
         }
 
         [MonoPInvokeCallback(typeof(NSErrorCallback))]
@@ -44,7 +59,8 @@ namespace Apple.GameKit
         private static class Interop
         {
             [DllImport(InteropUtility.DLLName)]
-            public static extern void DefaultNSErrorHandler_Set(NSExceptionCallback callback);
+            public static extern void DefaultNSErrorHandler_Set(NSErrorCallback callback);
         }
     }
 }
+#endif

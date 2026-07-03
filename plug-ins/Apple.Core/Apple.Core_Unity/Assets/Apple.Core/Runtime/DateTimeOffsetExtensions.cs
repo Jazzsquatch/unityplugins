@@ -1,3 +1,4 @@
+#if UNITY_IOS
 namespace System
 {
     public static class DateTimeOffsetExtensions
@@ -13,3 +14,4 @@ namespace System
         }
     }
 }
+#endif

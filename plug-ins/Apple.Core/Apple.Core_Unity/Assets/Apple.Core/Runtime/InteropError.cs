@@ -1,3 +1,4 @@
+#if UNITY_IOS
 using System.Runtime.InteropServices;
 
 namespace Apple.Core.Runtime
@@ -10,3 +11,4 @@ namespace Apple.Core.Runtime
         public string TaskId;
     }
 }
+#endif

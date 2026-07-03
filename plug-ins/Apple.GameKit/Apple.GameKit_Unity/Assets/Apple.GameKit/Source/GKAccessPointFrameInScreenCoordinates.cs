@@ -1,4 +1,5 @@
-﻿using System.Runtime.InteropServices;
+﻿#if UNITY_IOS
+using System.Runtime.InteropServices;
 using UnityEngine;
 
 namespace Apple.GameKit
@@ -17,3 +18,4 @@ namespace Apple.GameKit
         }
     }
 }
+#endif

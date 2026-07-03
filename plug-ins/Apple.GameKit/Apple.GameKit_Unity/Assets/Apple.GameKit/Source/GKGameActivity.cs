@@ -1,3 +1,4 @@
+#if UNITY_IOS
 #define IOS_19_BETA_1_WANTSTOPLAY_MAIN_THREAD_WORKAROUND
 
 using System;
@@ -484,3 +485,4 @@ namespace Apple.GameKit
         }
     }
 }
+#endif

@@ -1,3 +1,4 @@
+#if UNITY_IOS
 using System;
 using System.Collections.Generic;
 using System.Reflection;
@@ -71,3 +72,4 @@ namespace Apple.Core.Runtime
         }
     }
 }
+#endif

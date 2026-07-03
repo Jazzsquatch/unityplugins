@@ -1,3 +1,4 @@
+#if UNITY_IOS
 using System;
 
 namespace Apple.Core.Runtime
@@ -108,3 +109,4 @@ namespace Apple.Core.Runtime
         #endregion
     }
 }
+#endif

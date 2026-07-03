@@ -1,3 +1,4 @@
+#if UNITY_IOS
 using System;
 using System.Linq;
 using System.Reflection;
@@ -210,3 +211,4 @@ namespace Apple.Core
         #endregion
     }
 }
+#endif

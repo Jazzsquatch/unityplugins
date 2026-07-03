@@ -1,4 +1,5 @@
-﻿using System;
+﻿#if UNITY_IOS
+using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Linq;
@@ -130,3 +131,4 @@ namespace Apple.Core.Runtime
         public static extern void NSMutableDictionary_RemoveAllObjects(IntPtr nsMutableDictionaryPtr, NSExceptionCallback onException);
     }
 }
+#endif

@@ -1,4 +1,5 @@
-﻿namespace Apple.Core
+﻿#if UNITY_IOS
+namespace Apple.Core
 {
     internal static class InteropUtility
     {
@@ -9,3 +10,4 @@
 #endif
     }
 }
+#endif

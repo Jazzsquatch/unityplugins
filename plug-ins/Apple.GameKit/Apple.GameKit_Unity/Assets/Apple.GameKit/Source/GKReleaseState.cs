@@ -1,3 +1,4 @@
+#if UNITY_IOS
 using Apple.Core;
 
 namespace Apple.GameKit
@@ -28,3 +29,4 @@ namespace Apple.GameKit
         Prereleased = 2
     }
 }
+#endif

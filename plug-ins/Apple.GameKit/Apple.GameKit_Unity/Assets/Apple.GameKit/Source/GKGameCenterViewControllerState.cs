@@ -1,3 +1,4 @@
+#if UNITY_IOS
 using Apple.Core;
 
 namespace Apple.GameKit
@@ -52,3 +53,4 @@ namespace Apple.GameKit
         LocalPlayerFriendsList = 5
     }
 }
+#endif

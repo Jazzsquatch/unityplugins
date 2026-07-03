@@ -1,3 +1,4 @@
+#if UNITY_IOS
 using System;
 using System.Net;
 using System.Net.Sockets;
@@ -64,3 +65,4 @@ namespace Apple.Core.Runtime
         }
     }
 }
+#endif

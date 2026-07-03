@@ -1,4 +1,6 @@
-﻿using System;
+﻿
+#if UNITY_IOS
+using System;
 using System.Runtime.InteropServices;
 using Apple.Core;
 using Apple.Core.Runtime;
@@ -45,3 +47,4 @@ namespace Apple.GameKit.Multiplayer
         }
     }
 }
+#endif

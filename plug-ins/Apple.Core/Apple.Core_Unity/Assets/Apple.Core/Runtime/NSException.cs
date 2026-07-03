@@ -1,4 +1,5 @@
-﻿using System;
+﻿#if UNITY_IOS
+using System;
 using System.Runtime.InteropServices;
 using AOT;
 
@@ -76,3 +77,4 @@ namespace Apple.Core.Runtime
         }
     }
 }
+#endif

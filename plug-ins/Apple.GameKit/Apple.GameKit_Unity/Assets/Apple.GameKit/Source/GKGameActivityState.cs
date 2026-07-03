@@ -1,3 +1,4 @@
+#if UNITY_IOS
 using Apple.Core;
 
 namespace Apple.GameKit
@@ -31,3 +32,4 @@ namespace Apple.GameKit
         Ended = 4
     }
 }
+#endif

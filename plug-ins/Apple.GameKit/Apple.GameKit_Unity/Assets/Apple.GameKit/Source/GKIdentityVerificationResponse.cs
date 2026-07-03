@@ -1,4 +1,5 @@
-﻿using System;
+﻿#if UNITY_IOS
+using System;
 using Apple.Core.Runtime;
 
 namespace Apple.GameKit.Players
@@ -28,3 +29,4 @@ namespace Apple.GameKit.Players
         public UInt64 Timestamp;
     }
 }
+#endif

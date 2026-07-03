@@ -1,3 +1,4 @@
+#if UNITY_IOS
 using System;
 using System.Runtime.InteropServices;
 using UnityEngine;
@@ -85,3 +86,4 @@ namespace Apple.Core
  
     }
 }
+#endif

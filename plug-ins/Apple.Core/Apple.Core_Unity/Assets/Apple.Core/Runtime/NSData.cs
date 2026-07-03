@@ -1,3 +1,4 @@
+#if UNITY_IOS
 using System;
 using System.Runtime.InteropServices;
 
@@ -75,3 +76,4 @@ namespace Apple.Core.Runtime
         }
     }
 }
+#endif

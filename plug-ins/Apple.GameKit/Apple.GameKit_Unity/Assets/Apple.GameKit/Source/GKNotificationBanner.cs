@@ -1,9 +1,11 @@
+#if UNITY_IOS
 using System;
 using System.Runtime.InteropServices;
 using Apple.Core;
 
 namespace Apple.GameKit
 {
+
 #if !UNITY_VISIONOS
     /// <summary>
     /// A notification banner that displays text to the player.
@@ -34,5 +36,6 @@ namespace Apple.GameKit
             public static extern void GKNotificationBanner_ShowWithDuration(string title, string message, double duration);
         }
     }
-#endif
 }
+#endif
+#endif

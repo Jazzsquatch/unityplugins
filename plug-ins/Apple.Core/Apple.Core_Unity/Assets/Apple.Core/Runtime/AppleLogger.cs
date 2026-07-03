@@ -1,4 +1,5 @@
-﻿using System.Runtime.InteropServices;
+﻿#if UNITY_IOS
+using System.Runtime.InteropServices;
 using UnityEngine;
 
 namespace Apple.Core
@@ -26,3 +27,4 @@ namespace Apple.Core
         internal static extern void NSLog(string msg);
     }
 }
+#endif
